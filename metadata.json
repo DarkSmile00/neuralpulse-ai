@@ -1,0 +1,6 @@
+{
+  "name": "NeuralPulse AI",
+  "description": "Predict Revenue Anomalies Before They Happen — real-time revenue telemetry, anomaly radar, natural language SQL, and AI-powered recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
